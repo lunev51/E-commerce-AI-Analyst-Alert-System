@@ -1,0 +1,9 @@
+order_id,date,product_name,sku,quantity,price,status
+1001,2026-04-12,Mountain Bike Pro 26",MB-001,1,599.99,completed
+1002,2026-04-12,City Cruiser 28",CC-002,2,349.99,completed
+1003,2026-04-12,Kids Bike 20",KB-003,1,199.99,pending
+1004,2026-04-12,Electric Bike 27.5",EB-005,1,1299.99,completed
+1005,2026-04-11,Road Racer 700c,RR-004,1,899.99,completed
+1006,2026-04-11,Folding Bike 20",FB-006,2,449.99,completed
+1007,2026-04-11,BMX Freestyle 20",BM-007,1,299.99,pending
+1008,2026-04-10,Hybrid Commuter 28",HC-008,1,529.99,completed
